@@ -1925,6 +1925,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "4b5d7d3a-a8d2-4b67-97bd-ebec466ae14c",
+      "firstName": "Elina",
+      "lastName": "Putrenkow",
+      "birthday": "2015-08-02",
+      "belt": "Weiß",
+      "beltSize": "240 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
