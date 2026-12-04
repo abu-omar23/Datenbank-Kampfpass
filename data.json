@@ -1872,9 +1872,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     },
