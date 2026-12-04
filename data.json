@@ -1909,6 +1909,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "664ce21e-8dce-48e4-96f9-f0dbb9c57b6c",
+      "firstName": "Milan",
+      "lastName": "Schmidt",
+      "birthday": "2017-04-05",
+      "belt": "Weiß",
+      "beltSize": "240 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
