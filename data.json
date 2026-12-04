@@ -1861,6 +1861,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "7a7cf467-acaa-41b7-8892-4e5b8e5e43cb",
+      "firstName": "Julien",
+      "lastName": "Hermann",
+      "birthday": "2018-10-16",
+      "belt": "Weiß",
+      "beltSize": "240 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
