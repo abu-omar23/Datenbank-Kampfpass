@@ -1838,7 +1838,7 @@
       "belt": "Orange-Grün",
       "beltSize": "280 cm",
       "notes": "",
-      "plannedExam": false,
+      "plannedExam": true,
       "planningTargetBelt": "",
       "planningRegistrationType": "",
       "planningPaidAmount": "",
