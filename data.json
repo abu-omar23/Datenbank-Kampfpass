@@ -1893,6 +1893,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "e2fa3093-86b9-4492-b7e7-0d3397caf1e3",
+      "firstName": "Lucas",
+      "lastName": "Ongrienth",
+      "birthday": "2015-03-22",
+      "belt": "Weiß",
+      "beltSize": "280 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
