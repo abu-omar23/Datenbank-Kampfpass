@@ -772,7 +772,7 @@
       "belt": "Orange-Grün",
       "beltSize": "",
       "notes": "",
-      "plannedExam": false,
+      "plannedExam": true,
       "planningTargetBelt": "",
       "planningRegistrationType": "",
       "planningPaidAmount": "",
