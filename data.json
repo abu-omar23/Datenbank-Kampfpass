@@ -198,9 +198,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Blau",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -558,9 +558,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Grün",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -666,9 +666,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Grün",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -720,9 +720,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Grün",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -774,9 +774,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Grün",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -1256,9 +1256,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1396,9 +1396,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1424,9 +1424,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -1452,9 +1452,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -1480,9 +1480,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1508,9 +1508,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1536,9 +1536,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1592,9 +1592,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1856,7 +1856,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "60",
       "planningPaymentMethod": "Bar",
       "annualStamps": [],
@@ -1888,9 +1888,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     },
@@ -1936,9 +1936,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     },
@@ -1952,9 +1952,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     }
