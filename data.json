@@ -1973,6 +1973,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "3159e24b-fb0c-441c-a036-c2a603e1085d",
+      "firstName": "Demijan",
+      "lastName": "Kryeziu",
+      "birthday": "2010-01-01",
+      "belt": "Weiß",
+      "beltSize": "280 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
