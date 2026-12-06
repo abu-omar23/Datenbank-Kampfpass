@@ -1036,7 +1036,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange-Grün",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [
@@ -1312,7 +1312,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [
@@ -1368,7 +1368,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [
@@ -1652,7 +1652,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange-Grün",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [
@@ -1968,7 +1968,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [],
@@ -1984,7 +1984,7 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
+      "planningRegistrationType": "mündlich",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [],
