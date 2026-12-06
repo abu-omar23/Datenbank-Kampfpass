@@ -559,7 +559,7 @@
       "plannedExam": true,
       "planningTargetBelt": "Grün",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
+      "planningPaidAmount": "40",
       "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
@@ -775,7 +775,7 @@
       "plannedExam": true,
       "planningTargetBelt": "Grün",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
+      "planningPaidAmount": "40",
       "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
@@ -1712,9 +1712,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Orange",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [],
       "exams": []
     },
@@ -1840,9 +1840,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Grün",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [],
       "exams": []
     },
