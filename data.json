@@ -1957,6 +1957,22 @@
       "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "bf6260fa-d4e4-4db2-a6b6-bfb3f4f05151",
+      "firstName": "Delila",
+      "lastName": "Gerekli",
+      "birthday": "2017-08-07",
+      "belt": "Gelb-Orange",
+      "beltSize": "260 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
