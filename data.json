@@ -1989,6 +1989,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "4ac583e1-fa9a-4c4e-81f6-e034fad2d402",
+      "firstName": "Maxim",
+      "lastName": "Rydaev",
+      "birthday": "2019-02-22",
+      "belt": "Weiß",
+      "beltSize": "260 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
