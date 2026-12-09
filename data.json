@@ -1966,7 +1966,7 @@
       "belt": "Gelb-Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
+      "plannedExam": false,
       "planningTargetBelt": "Orange",
       "planningRegistrationType": "Zettel",
       "planningPaidAmount": "",
