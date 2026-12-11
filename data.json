@@ -2037,6 +2037,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "1ca27e36-91f6-4d8d-b6cb-c62678d7a0e0",
+      "firstName": "Luis",
+      "lastName": "Martin",
+      "birthday": "2016-01-01",
+      "belt": "Weiß",
+      "beltSize": "260 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
