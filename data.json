@@ -2005,6 +2005,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "a91942a2-f2cc-4b31-9b47-7ba997a06c0a",
+      "firstName": "Raphael",
+      "lastName": "Markatselis",
+      "birthday": "2005-09-01",
+      "belt": "Weiß",
+      "beltSize": "300 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
