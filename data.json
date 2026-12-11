@@ -2021,6 +2021,22 @@
       "planningPaymentMethod": "",
       "annualStamps": [],
       "exams": []
+    },
+    {
+      "id": "893d9cc1-9f44-4ba4-8373-0de713a3834a",
+      "firstName": "Jannis",
+      "lastName": "Markatselis",
+      "birthday": "2005-09-01",
+      "belt": "Weiß",
+      "beltSize": "300 cm",
+      "notes": "",
+      "plannedExam": true,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
+      "annualStamps": [],
+      "exams": []
     }
   ]
 }
