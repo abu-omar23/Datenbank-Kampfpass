@@ -1037,7 +1037,7 @@
       "plannedExam": true,
       "planningTargetBelt": "Orange-Grün",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
+      "planningPaidAmount": "Verrechnet",
       "planningPaymentMethod": "",
       "annualStamps": [
         {
@@ -1313,8 +1313,8 @@
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1369,8 +1369,8 @@
       "plannedExam": true,
       "planningTargetBelt": "Gelb-Orange",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [
         {
           "year": "2026",
@@ -1653,8 +1653,8 @@
       "plannedExam": true,
       "planningTargetBelt": "Orange-Grün",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Überweisung",
       "annualStamps": [
         {
           "year": "2026",
@@ -1921,8 +1921,8 @@
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
       "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningPaidAmount": "60",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     },
@@ -2000,9 +2000,9 @@
       "notes": "",
       "plannedExam": true,
       "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "",
-      "planningPaidAmount": "",
-      "planningPaymentMethod": "",
+      "planningRegistrationType": "Zettel",
+      "planningPaidAmount": "40",
+      "planningPaymentMethod": "Bar",
       "annualStamps": [],
       "exams": []
     },
@@ -2015,8 +2015,8 @@
       "beltSize": "300 cm",
       "notes": "",
       "plannedExam": true,
-      "planningTargetBelt": "",
-      "planningRegistrationType": "",
+      "planningTargetBelt": "Gelb",
+      "planningRegistrationType": "mündlich",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [],
@@ -2031,8 +2031,8 @@
       "beltSize": "300 cm",
       "notes": "",
       "plannedExam": true,
-      "planningTargetBelt": "",
-      "planningRegistrationType": "",
+      "planningTargetBelt": "Gelb",
+      "planningRegistrationType": "mündlich",
       "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [],
