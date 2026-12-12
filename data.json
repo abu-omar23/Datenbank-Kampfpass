@@ -263,14 +263,14 @@
       "firstName": "Antonio",
       "lastName": "Smilyovic",
       "birthday": "2013-12-19",
-      "belt": "Grün-Blau",
+      "belt": "Blau",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Blau",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -290,6 +290,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "7116e809-6f7f-4d80-8cdd-2faf329ce5f1",
+          "date": "2026-12-12",
+          "belt": "Blau",
+          "note": ""
+        },
         {
           "id": "47bca35d-1a14-4ac9-b8a3-51e12af3c366",
           "date": "2026-05-09",
@@ -397,14 +403,14 @@
       "firstName": "Roman",
       "lastName": "Schröder",
       "birthday": "2011-09-25",
-      "belt": "Grün",
+      "belt": "Blau",
       "beltSize": "300 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Blau",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -416,6 +422,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "040aaa33-dab9-4b40-8c89-221790448818",
+          "date": "2026-12-12",
+          "belt": "Blau",
+          "note": ""
+        },
         {
           "id": "69a2c583-4785-4e77-b791-6fdd2d0dbff5",
           "date": "2026-05-09",
@@ -553,14 +565,14 @@
       "firstName": "Berken",
       "lastName": "Temel",
       "birthday": "2016-08-07",
-      "belt": "Orange-Grün",
+      "belt": "Grün",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Grün",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -576,6 +588,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "76afcad0-b4e4-44e0-be64-7eb47c3f6c63",
+          "date": "2026-12-12",
+          "belt": "Grün",
+          "note": ""
+        },
         {
           "id": "71404696-1a04-4dbc-aeb4-d8aef2115e67",
           "date": "2026-05-09",
@@ -661,14 +679,14 @@
       "firstName": "Noah",
       "lastName": "Lorenz",
       "birthday": "2015-07-16",
-      "belt": "Orange-Grün",
+      "belt": "Grün",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Grün",
-      "planningRegistrationType": "Zettel",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
       "planningPaidAmount": "",
-      "planningPaymentMethod": "Überweisung",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -684,6 +702,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "6e79e021-692f-4793-b81d-280746bfb2d2",
+          "date": "2026-12-12",
+          "belt": "Grün",
+          "note": ""
+        },
         {
           "id": "0b4c4a2f-4a3c-4f63-ac40-92e0e1488f80",
           "date": "2026-05-09",
@@ -715,14 +739,14 @@
       "firstName": "Alisa",
       "lastName": "Khachatrian",
       "birthday": "2016-12-08",
-      "belt": "Orange-Grün",
+      "belt": "Grün",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -738,6 +762,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "b741b3b7-0bbd-4462-8ef6-9dfcfadfa627",
+          "date": "2026-12-12",
+          "belt": "Grün",
+          "note": ""
+        },
         {
           "id": "7f2adfff-562b-4b27-8ab2-fe3785a9fda3",
           "date": "2026-05-09",
@@ -769,14 +799,14 @@
       "firstName": "Eleyna",
       "lastName": "Alhattab-Partar",
       "birthday": "2018-01-09",
-      "belt": "Orange-Grün",
+      "belt": "Grün",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -792,6 +822,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "2ff54b0a-c8fb-460a-927d-08ce8df914fc",
+          "date": "2026-12-12",
+          "belt": "Grün",
+          "note": ""
+        },
         {
           "id": "b2ec04db-0780-48ba-a096-520390abcf8a",
           "date": "2026-05-09",
@@ -861,14 +897,14 @@
       "firstName": "Herdem",
       "lastName": "Gerekli",
       "birthday": "2019-01-28",
-      "belt": "Orange",
+      "belt": "Orange-Grün",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange-Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "75",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -880,6 +916,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "bd4c6833-cc19-4d3d-a9dd-9012b213cef8",
+          "date": "2026-12-12",
+          "belt": "Orange-Grün",
+          "note": ""
+        },
         {
           "id": "7857cc05-1da0-4a54-afae-b6d20408595b",
           "date": "2026-05-09",
@@ -1031,13 +1073,13 @@
       "firstName": "Damir",
       "lastName": "Skotar",
       "birthday": "2018-06-17",
-      "belt": "Orange",
+      "belt": "Orange-Grün",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange-Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "Verrechnet",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
       "planningPaymentMethod": "",
       "annualStamps": [
         {
@@ -1050,6 +1092,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "c4bffc88-0ccc-4e12-b593-621aa3eb9dab",
+          "date": "2026-12-12",
+          "belt": "Orange-Grün",
+          "note": ""
+        },
         {
           "id": "ee541cba-e7dc-4936-959b-3565ed4a331f",
           "date": "2026-05-09",
@@ -1195,14 +1243,14 @@
       "firstName": "Ari",
       "lastName": "Zukaj",
       "birthday": "2018-01-29",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1210,6 +1258,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "1b83fe53-37d9-46c6-bd9c-45972eb75079",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "f3410763-4cd9-42b6-8a2d-caa7b798af02",
           "date": "2026-05-09",
@@ -1251,14 +1305,14 @@
       "firstName": "Hasan",
       "lastName": "Cubuk",
       "birthday": "2019-12-01",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1266,6 +1320,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "4bff1be5-6599-42d4-a752-147af294a19c",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "7bd15e25-77f6-4c67-9db2-5ddf1c32df86",
           "date": "2026-05-09",
@@ -1307,14 +1367,14 @@
       "firstName": "Leonard",
       "lastName": "Arifi",
       "birthday": "2016-08-15",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1322,6 +1382,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "06b6a7c8-0919-4309-a2cc-2ce1c64076f4",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "ef23a814-e9c3-4a1c-b091-ded1036f0a0b",
           "date": "2026-05-09",
@@ -1363,14 +1429,14 @@
       "firstName": "Vukan",
       "lastName": "Rajovic",
       "birthday": "2014-11-18",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1378,6 +1444,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "ee19b035-3ebd-49d2-a4db-bfb4e465f600",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "49428154-0817-47b2-be16-af223427d401",
           "date": "2026-05-09",
@@ -1391,14 +1463,14 @@
       "firstName": "Klara",
       "lastName": "Peschke",
       "birthday": "2019-11-17",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "220 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1406,6 +1478,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "9814d0fb-494a-4337-b8f6-1648307785df",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "9e12c6d0-ca56-45ca-b5a8-6fd91e86f354",
           "date": "2026-05-09",
@@ -1419,14 +1497,14 @@
       "firstName": "Julius",
       "lastName": "Pontow",
       "birthday": "2012-11-24",
-      "belt": "Gelb",
+      "belt": "Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1434,6 +1512,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "59361bd5-a82e-4edb-913b-f22320184949",
+          "date": "2026-12-12",
+          "belt": "Orange",
+          "note": ""
+        },
         {
           "id": "ad4655a4-cd48-4e9e-8173-8ccbf04ee8ef",
           "date": "2026-05-09",
@@ -1447,14 +1531,14 @@
       "firstName": "Jan",
       "lastName": "Pontow",
       "birthday": "2017-08-12",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1462,6 +1546,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "e89712b5-91a1-4da0-aa72-26565a0e9fc6",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "e15f39b4-dec7-4f0d-8a01-85955ea9b67a",
           "date": "2017-05-09",
@@ -1475,14 +1565,14 @@
       "firstName": "Sercan",
       "lastName": "Unlu",
       "birthday": "2015-10-13",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1490,6 +1580,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "47a4b9b0-5a9a-4abe-a49d-7404c964de92",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "cb60d8e6-999e-4225-8781-1a83f3a3329b",
           "date": "2026-05-09",
@@ -1503,14 +1599,14 @@
       "firstName": "Liana",
       "lastName": "Hess",
       "birthday": "2019-06-30",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "220 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1518,6 +1614,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "4fd82490-f3ad-471f-89e1-4b414ecd398f",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "059481a1-4b42-42c0-a8c6-9def79bb3c9d",
           "date": "2026-05-09",
@@ -1531,14 +1633,14 @@
       "firstName": "Rayyan",
       "lastName": "Arrassen",
       "birthday": "2019-02-21",
-      "belt": "Gelb",
+      "belt": "Gelb-Orange",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb-Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1546,6 +1648,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "95c47e7c-00dd-4bd8-8283-731a8d9bca57",
+          "date": "2026-12-12",
+          "belt": "Gelb-Orange",
+          "note": ""
+        },
         {
           "id": "3560ddea-d74b-477c-bfce-7cd11818acf8",
           "date": "2026-05-09",
@@ -1587,14 +1695,14 @@
       "firstName": "Vanessa",
       "lastName": "Fries",
       "birthday": "2012-06-28",
-      "belt": "Gelb",
+      "belt": "Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1602,6 +1710,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "8000aaeb-82ec-40bb-b730-96b1b451b5fd",
+          "date": "2026-12-12",
+          "belt": "Orange",
+          "note": ""
+        },
         {
           "id": "394ecd03-8163-4f7a-8d64-de23cb56fcbd",
           "date": "2026-05-09",
@@ -1647,14 +1761,14 @@
       "firstName": "Kevin",
       "lastName": "Cebuc",
       "birthday": "2017-08-23",
-      "belt": "Orange",
+      "belt": "Orange-Grün",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange-Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
@@ -1662,6 +1776,12 @@
         }
       ],
       "exams": [
+        {
+          "id": "5ae1d196-fa9a-442a-b5ae-1d4d3f0fb520",
+          "date": "2026-12-12",
+          "belt": "Orange-Grün",
+          "note": ""
+        },
         {
           "id": "61c1f7bd-07c8-4c67-b509-f177f6ef10e3",
           "date": "2026-05-09",
@@ -1707,16 +1827,23 @@
       "firstName": "Luisa",
       "lastName": "Stadtmüller",
       "birthday": "2009-04-16",
-      "belt": "Gelb",
+      "belt": "Orange",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Orange",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "c469cc56-f6d9-4232-99b8-cc04ddb261d7",
+          "date": "2026-12-12",
+          "belt": "Orange",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "7ecd8849-eb54-450a-81ea-78de60ad41ed",
@@ -1835,128 +1962,184 @@
       "firstName": "Ferid",
       "lastName": "Boukhari",
       "birthday": "2013-09-02",
-      "belt": "Orange-Grün",
+      "belt": "Grün",
       "beltSize": "280 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Grün",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "b93601f7-5265-4a67-98b3-aac3cff2ab49",
+          "date": "2026-12-12",
+          "belt": "Grün",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "f7eede0b-a3a0-43fc-88c2-279ff0601d44",
       "firstName": "Eduard",
       "lastName": "Musuroi",
       "birthday": "",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "771192ff-2135-4339-8cc5-50845394eea5",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "7a7cf467-acaa-41b7-8892-4e5b8e5e43cb",
       "firstName": "Julien",
       "lastName": "Hermann",
       "birthday": "2018-10-16",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "646ec07b-c721-4f8f-9575-2db690502414",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "6cb2899d-c5f4-4b1e-9fff-bcab98951e82",
       "firstName": "Yves",
       "lastName": "Klauser",
       "birthday": "2016-11-17",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "a2512285-e34b-4eac-b7ab-f1fd549fc469",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "e2fa3093-86b9-4492-b7e7-0d3397caf1e3",
       "firstName": "Lucas",
       "lastName": "Ongrienth",
       "birthday": "2015-03-22",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "280 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Überweisung",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "66194ce1-1220-497f-962e-34e289516fe9",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "664ce21e-8dce-48e4-96f9-f0dbb9c57b6c",
       "firstName": "Milan",
       "lastName": "Schmidt",
       "birthday": "2017-04-05",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "98e14bdd-2620-4c43-8efa-d480b003b5e5",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "4b5d7d3a-a8d2-4b67-97bd-ebec466ae14c",
       "firstName": "Elina",
       "lastName": "Putrenkow",
       "birthday": "2015-08-02",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "240 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "bd16d54b-c5dc-4da0-a5b4-51e8309ff70f",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "a2f60144-de7a-44fe-8569-522e1d113b38",
       "firstName": "Philip",
       "lastName": "Wolf",
       "birthday": "2014-10-07",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "8465ff4f-48ce-4ac0-832b-472ea8cd3435",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "bf6260fa-d4e4-4db2-a6b6-bfb3f4f05151",
@@ -1979,80 +2162,115 @@
       "firstName": "Demijan",
       "lastName": "Kryeziu",
       "birthday": "2010-01-01",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "280 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "2f2e0289-039b-4e8a-84f6-d1e09f422339",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "4ac583e1-fa9a-4c4e-81f6-e034fad2d402",
       "firstName": "Maxim",
       "lastName": "Rydaev",
       "birthday": "2019-02-22",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "9913a5d8-4748-4015-9a47-5d703602a6fd",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "a91942a2-f2cc-4b31-9b47-7ba997a06c0a",
       "firstName": "Raphael",
       "lastName": "Markatselis",
       "birthday": "2005-09-01",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "300 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "624265c1-728b-4d43-bb34-d38ad2b7a97e",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "893d9cc1-9f44-4ba4-8373-0de713a3834a",
       "firstName": "Jannis",
       "lastName": "Markatselis",
       "birthday": "2005-09-01",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "300 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "ae02250f-649f-4ce7-b17c-a7dfeb07dc82",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "1ca27e36-91f6-4d8d-b6cb-c62678d7a0e0",
       "firstName": "Luis",
       "lastName": "Martin",
       "birthday": "2016-01-01",
-      "belt": "Weiß",
+      "belt": "Gelb",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Gelb",
-      "planningRegistrationType": "mündlich",
-      "planningPaidAmount": "60",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [],
-      "exams": []
+      "exams": [
+        {
+          "id": "ab692225-d56e-4564-b4ee-a5ff7e80edf2",
+          "date": "2026-12-12",
+          "belt": "Gelb",
+          "note": ""
+        }
+      ]
     }
   ]
 }
