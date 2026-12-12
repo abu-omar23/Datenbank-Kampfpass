@@ -196,11 +196,11 @@
       "belt": "Grün-Blau",
       "beltSize": "260 cm",
       "notes": "",
-      "plannedExam": true,
-      "planningTargetBelt": "Blau",
-      "planningRegistrationType": "Zettel",
-      "planningPaidAmount": "40",
-      "planningPaymentMethod": "Bar",
+      "plannedExam": false,
+      "planningTargetBelt": "",
+      "planningRegistrationType": "",
+      "planningPaidAmount": "",
+      "planningPaymentMethod": "",
       "annualStamps": [
         {
           "year": "2026",
