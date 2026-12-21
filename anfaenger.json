@@ -14,9 +14,9 @@
         "21.12.2026"
       ],
       "registered": true,
-      "enrolled": true,
+      "enrolled": false,
       "registeredDate": "21.12.2026",
-      "enrolledDate": "21.12.2026",
+      "enrolledDate": "",
       "lastSeenAt": 1797868881935,
       "completed": "21.12.2026"
     }
