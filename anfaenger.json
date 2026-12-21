@@ -5,9 +5,9 @@
       "name": "Halim",
       "count": 0,
       "dates": [],
-      "registered": false,
+      "registered": true,
       "enrolled": false,
-      "registeredDate": "",
+      "registeredDate": "21.12.2026",
       "enrolledDate": ""
     },
     {
