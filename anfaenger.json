@@ -3,19 +3,20 @@
     {
       "id": "788e2140-e567-4048-bc28-8e7cb665a4e6",
       "name": "Halim",
-      "count": 5,
+      "count": 6,
       "dates": [
         "21.12.2026",
         "21.12.2026",
         "21.12.2026",
         "02.12.2026",
+        "21.12.2026",
         "21.12.2026"
       ],
-      "registered": false,
+      "registered": true,
       "enrolled": false,
-      "registeredDate": "",
+      "registeredDate": "21.12.2026",
       "enrolledDate": "",
-      "lastSeenAt": 1797868851778
+      "lastSeenAt": 1797868853623
     }
   ],
   "done": []
