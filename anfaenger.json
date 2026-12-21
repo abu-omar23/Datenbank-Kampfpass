@@ -7,9 +7,9 @@
       "dates": [
         "21.12.2026"
       ],
-      "registered": false,
+      "registered": true,
       "enrolled": false,
-      "registeredDate": "",
+      "registeredDate": "21.12.2026",
       "enrolledDate": ""
     },
     {
