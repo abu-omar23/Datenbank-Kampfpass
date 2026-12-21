@@ -3,8 +3,10 @@
     {
       "id": "7d11d067-f8d5-440d-81e7-428b36b3653d",
       "name": "Halim",
-      "count": 0,
-      "dates": [],
+      "count": 1,
+      "dates": [
+        "21.12.2026"
+      ],
       "registered": false,
       "enrolled": false,
       "registeredDate": "",
