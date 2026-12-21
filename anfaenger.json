@@ -1,5 +1,6 @@
 {
-  "active": [
+  "active": [],
+  "done": [
     {
       "id": "788e2140-e567-4048-bc28-8e7cb665a4e6",
       "name": "Halim",
@@ -15,11 +16,11 @@
         "21.12.2026"
       ],
       "registered": true,
-      "enrolled": false,
+      "enrolled": true,
       "registeredDate": "21.12.2026",
-      "enrolledDate": "",
-      "lastSeenAt": 1797868865413
+      "enrolledDate": "21.12.2026",
+      "lastSeenAt": 1797868868781,
+      "completed": "21.12.2026"
     }
-  ],
-  "done": []
+  ]
 }
