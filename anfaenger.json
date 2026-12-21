@@ -8,9 +8,9 @@
         "21.12.2026"
       ],
       "registered": true,
-      "enrolled": false,
+      "enrolled": true,
       "registeredDate": "21.12.2026",
-      "enrolledDate": ""
+      "enrolledDate": "21.12.2026"
     }
   ],
   "done": []
