@@ -1,26 +1,4 @@
 {
-  "active": [
-    {
-      "id": "788e2140-e567-4048-bc28-8e7cb665a4e6",
-      "name": "Halim",
-      "count": 8,
-      "dates": [
-        "21.12.2026",
-        "21.12.2026",
-        "21.12.2026",
-        "02.12.2026",
-        "21.12.2026",
-        "21.12.2026",
-        "21.12.2026",
-        "21.12.2026"
-      ],
-      "registered": false,
-      "enrolled": false,
-      "registeredDate": "",
-      "enrolledDate": "",
-      "lastSeenAt": 1797868886211,
-      "completed": "21.12.2026"
-    }
-  ],
+  "active": [],
   "done": []
 }
